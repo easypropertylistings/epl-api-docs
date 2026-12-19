@@ -93,19 +93,19 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-wp_timezone.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-current_datetime.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_array_replace_recursive.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_user_link_meta_keys.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_user_text_meta_keys.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_sanitize_user_link_meta.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_sanitize_user_text_meta.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_profile_link_protocols.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_user_meta_sanitizers.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_list_listings_contextual_help.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_sanitize_amount.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_format_amount.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_currency_filter.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_currency_decimal_filter.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_format_the_excerpt.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_sanitize_key.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_user_link_meta_keys.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_user_text_meta_keys.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_sanitize_user_link_meta.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_sanitize_user_text_meta.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_profile_link_protocols.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_user_meta_sanitizers.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-EPL.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_author_meta.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_the_property_address.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_property_address.html</loc></url>
@@ -123,7 +123,6 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_do_request_action.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_process_actions.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_process_admin_actions.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-EPL.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_print_errors.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_errors.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_set_error.html</loc></url>
@@ -131,6 +130,7 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_unset_error.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_var_dump.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_print_r.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_list_listings_contextual_help.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_core_post_types.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_core_sales_post_types.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_core_rental_post_types.html</loc></url>
@@ -156,17 +156,6 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_listing_has_links.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_admin_option_licence_fields.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_listings_contextual_help.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-get_epl_image_sizes.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_image_sizes.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_image_size_names_choose.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_property_author_archives.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_custom_post_author_archive.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_populate_post_author_email.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_populate_secondary_author_email.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_populate_primary_agent_email.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_populate_primary_agent_name.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_populate_property_unique_id.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_populate_property_office_id.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_fancy_pagination.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_pagination_html.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_multipage_link.html</loc></url>
@@ -184,9 +173,18 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_prev_contact_link.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_contact_fields.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_access.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_admin_listing_map.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_admin_body_class.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_admin_google_maps_api_notification.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-get_epl_image_sizes.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_image_sizes.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_image_size_names_choose.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_is_author_archive_query.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_property_author_archives.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_custom_post_author_archive.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_populate_post_author_email.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_populate_secondary_author_email.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_populate_primary_agent_email.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_populate_primary_agent_name.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_populate_property_unique_id.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_populate_property_office_id.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-cal_days_in_month.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_flush_rewrite_rules.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_dashboard_widget_offer_rough.html</loc></url>
@@ -218,8 +216,6 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_sync_property_price_global.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_avatar_filter.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_update_featured_listing.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_plugin_action_links.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_plugin_row_meta.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contacts_page.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_views.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_tabs.html</loc></url>
@@ -235,6 +231,9 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_contact_screen_options.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_table_set_option.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_contact_screen_opts.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_admin_listing_map.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_admin_body_class.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_admin_google_maps_api_notification.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_reports_page.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_reports_default_views.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_reporting_view.html</loc></url>
@@ -248,6 +247,8 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_reports_business.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_reports_rural.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_reports_access.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_plugin_action_links.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_plugin_row_meta.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_admin_menu.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_menu_general.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_menu_settings.html</loc></url>
@@ -257,22 +258,36 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_menu_help.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_menu_tools.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_new_admin_option_fields.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_reports_graph.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_parse_report_dates.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_reports_graph_controls.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_report_dates.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_cache_expire.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_commit.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_decode.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_encode.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_regenerate_id.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_start.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_status.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_unset.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_write_close.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_cleanup.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_register_garbage_collection.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_tax_feature_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_commercial_listing_search_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_edit_contact.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_delete.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_save_note.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_save_listing.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_assign_existing_listing.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_meta_contact.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_new_contact.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_category_update.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_tag_add.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_tag_remove.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_action_menus.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_entry_header.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_entry_header_editable.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_assigned_tags.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_background_info.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_avatar.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_social_icons.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_contact_details.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_recent_interests.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_recent_activities.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_get_activities_html.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_get_listings_html.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_add_activity_form.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_add_listing_form.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_before_meta_field_property_owner.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_search_contact.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_search_contact_listing.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_search_user.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_save_note_note_tab.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_option.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_saved_option.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_refresh_settings_global.html</loc></url>
@@ -373,63 +388,52 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_generate_search_instance_counter.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_property_meta_label.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_local_timestamp.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_edit_contact.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_delete.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_save_note.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_save_listing.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_assign_existing_listing.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_meta_contact.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_new_contact.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_category_update.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_tag_add.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_tag_remove.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_action_menus.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_entry_header.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_entry_header_editable.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_assigned_tags.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_background_info.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_avatar.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_social_icons.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_contact_details.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_recent_interests.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_recent_activities.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_get_activities_html.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_get_listings_html.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_add_activity_form.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_add_listing_form.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_before_meta_field_property_owner.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_search_contact.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_search_contact_listing.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_search_user.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_save_note_note_tab.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_property_open_callback.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_settings.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_settings.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_googlemap_callback.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_googlemap_enqueue.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_tax_feature_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_reports_graph.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_parse_report_dates.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_reports_graph_controls.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_report_dates.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_property_admin_contact.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_custom_user_profile_fields.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_custom_user_profile_fields.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_save_custom_user_profile_fields.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_category_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_tax_location_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_settings.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_settings.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_cache_expire.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_commit.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_decode.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_encode.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_regenerate_id.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_start.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_status.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_unset.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_write_close.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_advanced_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_search_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_cleanup.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-wp_session_register_garbage_collection.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_property_open_callback.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_ons_init.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_ons_get_feed.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_ons_page.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_callback.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_sorting_options_callback.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_tax_location_callback.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_is_listing_results_page.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_is_page_builder_preview.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_listing_results_loop_callback.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_commercial_listing_search_callback.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_capture_form.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_capture_form_callback.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_search_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_category_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_button_energy_certificate.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_button_read_more.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_button_mini_web.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_auction_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_sorting_options_callback.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_property_map_default_callback.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_map_api_key_warning.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_button_external_link.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_button_read_more.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_advanced_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_archive_render_content.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-render_content.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_reset_property_object.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_create_property_object.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_property_single.html</loc></url>
@@ -570,39 +574,65 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_single_author_wrapper_start.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_single_author_wrapper_end.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_value_bool_checker.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_single_render_content.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_button_floor_plan.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_land.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_land_columns_heading.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_land_columns_value.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_contact.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_commercial_land.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_commercial_land_columns_heading.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_commercial_land_columns_value.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_auction_callback.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_contact.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_business.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_business_columns_heading.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_business_columns_value.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_business_sortable_columns.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_taxonomy_location.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_rental.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_rental_columns_heading.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_rental_columns_value.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_single_render_content.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_listing_meta_doc_callback.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_taxonomy_business_listings.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_load_core_templates.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_render_single_post.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_render_archive_post.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_active_theme_name_twentysixteen.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_button_mini_web.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_button_energy_certificate.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_widget_property_gallery.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_property.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_property_columns_heading.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_property_columns_value.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_googlemap_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_shortcode_googlemap_enqueue.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_land.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_land_columns_heading.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_land_columns_value.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_commercial.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_commercial_heading.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_commercial_columns_value.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_load_svg_listing_icons_head.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_load_svg_social_icons_head.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_whitelist_display_attr.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_svg_allowed_tags.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_init_svgs.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_widget_contact_form.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_taxonomy_contact_tag.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_contact_tag_bgcolor_field.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_edit_contact_tag_bgcolor_field.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_save_contact_tag_bgcolor.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_contact_tag_bgcolor.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_update_contact_tag_bgcolor.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_business.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_business_columns_heading.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_business_columns_value.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_business_sortable_columns.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_admin_screens.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_admin_enqueue_scripts.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_wp_enqueue_scripts.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_admin_styles.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_range_slider_label_html.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_taxonomy_business_listings.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_rental.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_rental_columns_heading.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_rental_columns_value.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_taxonomy_features.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_taxonomy_location.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_dashboard_widgets.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_status_dashboard_widget_callback.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_plural.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_posts_highlights.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_dashboard_activity_widget.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_dashboard_recent_comments.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_dashboard_recent_posts.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_rural.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_rural_columns_heading.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_rural_columns_value.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_property_address_suburb_column_orderby.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_custom_restrict_manage_posts.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_admin_posts_filter.html</loc></url>
@@ -620,35 +650,13 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_show_agent_name_in_column.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_listing_column_agent_callback.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_listing_column_featured_callback.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_load_svg_listing_icons_head.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_load_svg_social_icons_head.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_whitelist_display_attr.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_svg_allowed_tags.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_init_svgs.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_archive_render_content.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_taxonomy_contact_tag.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_contact_tag_bgcolor_field.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_edit_contact_tag_bgcolor_field.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_save_contact_tag_bgcolor.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_contact_tag_bgcolor.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_update_contact_tag_bgcolor.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_widget_property_search.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_widget_author.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_meta_box_init.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_meta_boxes.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_meta_box_inner_custom_box.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_save_meta_boxes.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_admin_screens.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_admin_enqueue_scripts.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_wp_enqueue_scripts.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_admin_styles.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_range_slider_label_html.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_taxonomy_features.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_widget_property_gallery.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_widget_recent_property.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_widget_contact_form.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_meta_boxes.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_meta_field_labels.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_meta_field_label.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-render_content.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_search_widget_fields.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_number_suffix_callback.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_price_slider_array.html</loc></url>
@@ -673,17 +681,10 @@
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_contact_capture_widget_form_fields.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_owners.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_field_sliders.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_custom_post_type_rural.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_rural_columns_heading.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_manage_rural_columns_value.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_widget_author.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_add_dashboard_widgets.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_status_dashboard_widget_callback.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_plural.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_posts_highlights.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_dashboard_activity_widget.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_dashboard_recent_comments.html</loc></url>
-			<url><loc>https://docs.easypropertylistings.com.au/function-epl_dashboard_recent_posts.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_register_widget_property_search.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_meta_boxes.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_meta_field_labels.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/function-epl_get_meta_field_label.html</loc></url>
 
 			<url><loc>https://docs.easypropertylistings.com.au/source-easy-property-listings.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/source-lib.assets.assets-svg.html</loc></url>
@@ -743,6 +744,7 @@
 			<url><loc>https://docs.easypropertylistings.com.au/source-lib.includes.libraries.class-recursive-arrayaccess.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/source-lib.includes.libraries.class-wp-session.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/source-lib.includes.libraries.wp-session.html</loc></url>
+			<url><loc>https://docs.easypropertylistings.com.au/source-lib.includes.libraries.wp_session.wp-session.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/source-lib.includes.options-front-end.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/source-lib.includes.options-global.html</loc></url>
 			<url><loc>https://docs.easypropertylistings.com.au/source-lib.includes.pagination.html</loc></url>
